@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">اسم المحل — الموقع الرسمي</title>
+    <meta name="description" content="الموقع الرسمي — خدمات احترافية في الرباط">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+
+    <!-- ═══ LOADER ═══ -->
+    <div class="loader" id="loader">
+        <div class="loader-inner">
+            <div class="loader-icon"><i class="fas fa-store"></i></div>
+            <div class="loader-bar"><div class="loader-fill"></div></div>
+            <p>...جاري التحميل</p>
+        </div>
+    </div>
+
+    <!-- ═══ NAVBAR ═══ -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">
+                <div class="logo-icon"><i class="fas fa-store"></i></div>
+                <span id="nav-name">اسم المحل</span>
+            </a>
+            <button class="nav-toggle" aria-label="Menu" onclick="toggleMenu()">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#services">خدماتنا</a></li>
+                <li><a href="#why-website">لماذا موقع؟</a></li>
+                <li><a href="#gallery">معرض</a></li>
+                <li><a href="#reviews">آراء</a></li>
+                <li><a href="#contact" class="btn-nav"><i class="fab fa-whatsapp"></i> تواصل معنا</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ═══ HERO ═══ -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="hero-pattern"></div>
+            <div class="hero-orbs">
+                <div class="orb orb-1"></div>
+                <div class="orb orb-2"></div>
+                <div class="orb orb-3"></div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge" data-reveal>
+                <i class="fas fa-crown"></i> الأفضل في الرباط
+            </div>
+            <h1 data-reveal>
+                <span class="hero-title-line">مرحبا بكم في</span>
+                <span class="hero-name-wrap">
+                    <span class="highlight" id="hero-name">اسم المحل</span>
+                </span>
+            </h1>
+            <p class="hero-subtitle" id="hero-desc" data-reveal>نقدم لكم أفضل الخدمات بجودة عالية واحترافية. خبرة طويلة في خدمتكم.</p>
+            <div class="hero-buttons" data-reveal>
+                <a href="#contact" class="btn btn-glow btn-lg">
+                    <i class="fab fa-whatsapp"></i> تواصل معنا
+                </a>
+                <a href="#services" class="btn btn-glass btn-lg">
+                    <i class="fas fa-arrow-down"></i> خدماتنا
+                </a>
+            </div>
+            <div class="hero-stats" data-reveal>
+                <div class="stat-card">
+                    <span class="stat-number" data-count="500">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">عميل سعيد</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-card">
+                    <span class="stat-number" data-count="10">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">سنوات خبرة</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-card">
+                    <span class="stat-number" data-count="4.8">0</span><span class="stat-plus">⭐</span>
+                    <span class="stat-label">تقييم Google</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#services"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- ═══ SERVICES ═══ -->
+    <section class="section" id="services">
+        <div class="container">
+            <div class="section-header" data-reveal>
+                <span class="section-tag"><i class="fas fa-concierge-bell"></i> خدماتنا</span>
+                <h2>شنو كنقدمو ليكم</h2>
+                <p>خدمات متنوعة بجودة عالية تلبي جميع احتياجاتكم</p>
+                <div class="section-line"></div>
+            </div>
+            <div class="services-grid" id="services-grid">
+                <!-- filled by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ WHY WEBSITE ═══ -->
+    <section class="section section-dark" id="why-website">
+        <div class="container">
+            <div class="section-header light" data-reveal>
+                <span class="section-tag"><i class="fas fa-laptop-code"></i> لماذا تحتاج موقع؟</span>
+                <h2>بلا Website، كتخسر Clients كل يوم</h2>
+                <p>90% من الناس كيقلبو على Google قبل ما يمشيو لأي محل</p>
+                <div class="section-line"></div>
+            </div>
+            <div class="why-grid">
+                <div class="why-card" data-reveal>
+                    <div class="why-number">01</div>
+                    <div class="why-icon"><i class="fas fa-search"></i></div>
+                    <h3>كتبان ف Google</h3>
+                    <p>الناس كيقلبو على خدمات بحالك ف Google. بلا site، ما غاديش يلقاوك. منافسينك لي عندهوم site كياخدو clients ديالك.</p>
+                </div>
+                <div class="why-card" data-reveal>
+                    <div class="why-number">02</div>
+                    <div class="why-icon"><i class="fas fa-handshake"></i></div>
+                    <h3>الثقة والمصداقية</h3>
+                    <p>75% ديال الناس كيحكمو على مصداقية أي محل من website ديالو. Site محترف = ثقة أكبر = زبائن أكثر.</p>
+                </div>
+                <div class="why-card" data-reveal>
+                    <div class="why-number">03</div>
+                    <div class="why-icon"><i class="fas fa-clock"></i></div>
+                    <h3>مفتوح 24/7</h3>
+                    <p>المحل ديالك كيسد، ولكن website ديالك ما كيسد أبدا. الزبائن يقدرو يشوفو الخدمات ديالك ويتواصلو معاك حتى في الليل.</p>
+                </div>
+                <div class="why-card" data-reveal>
+                    <div class="why-number">04</div>
+                    <div class="why-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>زيادة المبيعات</h3>
+                    <p>المحلات لي عندها website كتربح 40% زبائن أكثر. استثمار صغير، ربح كبير.</p>
+                </div>
+                <div class="why-card" data-reveal>
+                    <div class="why-number">05</div>
+                    <div class="why-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <h3>الكل عندو تلفون</h3>
+                    <p>أكثر من 25 مليون مغربي كيستعملو الإنترنت. إذا ما كنتش على الإنترنت، كأنك ما كنتش موجود.</p>
+                </div>
+                <div class="why-card" data-reveal>
+                    <div class="why-number">06</div>
+                    <div class="why-icon"><i class="fas fa-trophy"></i></div>
+                    <h3>تسبق المنافسة</h3>
+                    <p>أغلب المحلات في الرباط مازال ما عندهمش website. كون من الأوائل وخذ هاد الميزة قبل الجميع.</p>
+                </div>
+            </div>
+            <div class="why-cta" data-reveal>
+                <a href="#contact" class="btn btn-glow btn-lg">
+                    <i class="fab fa-whatsapp"></i> بغيت Website ديالي
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ ABOUT ═══ -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-visual" data-reveal>
+                    <div class="about-img" id="about-img">
+                        <div class="about-img-inner"></div>
+                    </div>
+                    <div class="about-float-card top">
+                        <i class="fas fa-star"></i>
+                        <div>
+                            <strong id="about-rating">4.8</strong>
+                            <span>تقييم Google</span>
+                        </div>
+                    </div>
+                    <div class="about-float-card bottom">
+                        <div class="exp-ring">
+                            <span class="exp-number">10+</span>
+                        </div>
+                        <span class="exp-label">سنوات خبرة</span>
+                    </div>
+                </div>
+                <div class="about-content" data-reveal>
+                    <span class="section-tag"><i class="fas fa-info-circle"></i> من نحن</span>
+                    <h2 id="about-title">لماذا تختارونا؟</h2>
+                    <p id="about-desc">نحن فريق محترف نقدم خدماتنا بشغف وإتقان. خبرتنا الطويلة في المجال تضمن لكم أفضل النتائج.</p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-check"><i class="fas fa-check"></i></div>
+                            <div>
+                                <strong>فريق محترف ومؤهل</strong>
+                                <span>خبراء متخصصين في مجالهم</span>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-check"><i class="fas fa-check"></i></div>
+                            <div>
+                                <strong>أسعار تنافسية</strong>
+                                <span>أفضل قيمة مقابل المال</span>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-check"><i class="fas fa-check"></i></div>
+                            <div>
+                                <strong>خدمة عملاء ممتازة</strong>
+                                <span>متواجدين دائما لخدمتكم</span>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-check"><i class="fas fa-check"></i></div>
+                            <div>
+                                <strong>موقع متميز في الرباط</strong>
+                                <span>في قلب المدينة، سهل الوصول</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary btn-lg">
+                        <i class="fab fa-whatsapp"></i> احجز الآن
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ GALLERY ═══ -->
+    <section class="section section-alt" id="gallery">
+        <div class="container">
+            <div class="section-header" data-reveal>
+                <span class="section-tag"><i class="fas fa-images"></i> معرض الصور</span>
+                <h2>أعمالنا</h2>
+                <p>اكتشفوا بعض من أعمالنا ومشاريعنا</p>
+                <div class="section-line"></div>
+            </div>
+            <div class="gallery-masonry" id="gallery-grid">
+                <!-- filled by JS with category images -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ REVIEWS ═══ -->
+    <section class="section" id="reviews">
+        <div class="container">
+            <div class="section-header" data-reveal>
+                <span class="section-tag"><i class="fas fa-comment-dots"></i> آراء العملاء</span>
+                <h2>شنو كيقولو عملاؤنا</h2>
+                <p>آراء حقيقية من عملائنا الكرام</p>
+                <div class="section-line"></div>
+            </div>
+            <div class="swiper reviews-swiper" data-reveal>
+                <div class="swiper-wrapper" id="reviews-wrapper">
+                    <!-- filled by JS -->
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ LOCATION + HOURS ═══ -->
+    <section class="section section-alt" id="location">
+        <div class="container">
+            <div class="section-header" data-reveal>
+                <span class="section-tag"><i class="fas fa-map-marker-alt"></i> موقعنا</span>
+                <h2>فين تلقاونا</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="location-grid">
+                <div class="map-container" data-reveal>
+                    <iframe
+                        id="map-iframe"
+                        src="https://maps.google.com/maps?q=Boulangerie%20%26%20P%C3%A2tisserie%20Ourfane%20Rabat&z=15&output=embed"
+                        width="100%" height="400" style="border:0; border-radius:16px;" allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+                <div class="hours-card" data-reveal>
+                    <div class="hours-header">
+                        <i class="fas fa-clock"></i>
+                        <h3>أوقات العمل</h3>
+                    </div>
+                    <div class="hours-list">
+                        <div class="hours-row"><span>الإثنين - الجمعة</span><span class="hours-time">09:00 - 21:00</span></div>
+                        <div class="hours-row"><span>السبت</span><span class="hours-time">09:00 - 22:00</span></div>
+                        <div class="hours-row"><span>الأحد</span><span class="hours-time">10:00 - 18:00</span></div>
+                    </div>
+                    <div class="hours-status open">
+                        <div class="status-dot"></div>
+                        مفتوح الآن
+                    </div>
+                    <div class="hours-address">
+                        <i class="fas fa-map-pin"></i>
+                        <span id="loc-address">الرباط، المغرب</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ CTA ═══ -->
+    <section class="cta-section" id="contact">
+        <div class="cta-bg">
+            <div class="cta-gradient"></div>
+            <div class="cta-orbs">
+                <div class="orb orb-1"></div>
+                <div class="orb orb-2"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="cta-content" data-reveal>
+                <div class="cta-badge"><i class="fas fa-bolt"></i> عرض خاص</div>
+                <h2>مستعدين نخدموكم!</h2>
+                <p>تواصلوا معنا دابا واستفيدوا من خدماتنا الاحترافية</p>
+                <div class="cta-buttons">
+                    <a href="#" class="btn btn-whatsapp btn-xl" id="whatsapp-btn">
+                        <i class="fab fa-whatsapp"></i> واتساب
+                    </a>
+                    <a href="#" class="btn btn-call-cta btn-xl" id="call-btn">
+                        <i class="fas fa-phone"></i> اتصل بنا
+                    </a>
+                    <a href="#" class="btn btn-maps-cta btn-xl" id="maps-btn">
+                        <i class="fas fa-map-marker-alt"></i> الموقع
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ FOOTER ═══ -->
+    <footer class="footer">
+        <div class="footer-wave">
+            <svg viewBox="0 0 1440 100" preserveAspectRatio="none"><path d="M0,40 C360,100 1080,0 1440,60 L1440,100 L0,100 Z" fill="currentColor"/></svg>
+        </div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="logo-icon sm"><i class="fas fa-store"></i></div>
+                        <h3 id="footer-name">اسم المحل</h3>
+                    </div>
+                    <p>خدمة احترافية في الرباط، المغرب</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-nav">
+                    <h4>روابط سريعة</h4>
+                    <a href="#home">الرئيسية</a>
+                    <a href="#services">خدماتنا</a>
+                    <a href="#gallery">معرض الصور</a>
+                    <a href="#contact">تواصل معنا</a>
+                </div>
+                <div class="footer-contact-info">
+                    <h4>معلومات التواصل</h4>
+                    <div class="contact-item"><i class="fas fa-map-marker-alt"></i><span id="footer-address">الرباط، المغرب</span></div>
+                    <div class="contact-item"><i class="fas fa-phone"></i><span id="footer-phone">06 XX XX XX XX</span></div>
+                    <div class="contact-item"><i class="fas fa-clock"></i><span>مفتوح يوميا</span></div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 <span id="footer-copy-name">اسم المحل</span> — جميع الحقوق محفوظة</p>
+                <p class="made-by">صُنع بواسطة <a href="https://mediabuz.ma" target="_blank">Mediabuz</a> ⚡</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ═══ WhatsApp Float ═══ -->
+    <a href="#" class="wa-float" id="wa-float" aria-label="WhatsApp">
+        <div class="wa-float-pulse"></div>
+        <i class="fab fa-whatsapp"></i>
+        <span class="wa-tooltip">راسلنا على واتساب</span>
+    </a>
+
+    <!-- ═══ Promo Banner ═══ -->
+    <div class="promo-banner" id="promo-banner">
+        <div class="promo-inner">
+            <span>🚀 هاد الموقع مجرد <strong>exemple</strong> — بغيتي واحد بحالو لمحلك؟</span>
+            <a href="https://wa.me/212774946024" target="_blank" class="promo-btn"><i class="fab fa-whatsapp"></i> Mediabuz</a>
+        </div>
+        <button class="promo-close" onclick="document.getElementById('promo-banner').classList.add('hidden')" aria-label="Close"><i class="fas fa-times"></i></button>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>window.__LEAD__ = {"name": "Boulangerie & Pâtisserie Ourfane", "phone": "0537632813", "cat": "bakery", "address": "Rabat", "rating": "4,2", "reviews": "208"};</script>
+    <script src="../../js/app.js"></script>
+</body>
+</html>

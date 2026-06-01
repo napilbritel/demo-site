@@ -238,16 +238,18 @@ function matchCat(cat) {
     return "default";
 }
 
-// ── URL params ───────────────────────────────────────────
+// ── Données : window.__LEAD__ (site dédié) sinon query string ──
 function getParams() {
+    const L = window.__LEAD__ || {};
     const p = new URLSearchParams(window.location.search);
+    const pick = (k, d) => (L[k] != null && L[k] !== "" ? L[k] : (p.get(k) || d));
     return {
-        name: p.get("name") || "اسم المحل",
-        phone: p.get("phone") || "",
-        cat: p.get("cat") || "",
-        address: p.get("address") || "الرباط، المغرب",
-        rating: p.get("rating") || "4.8",
-        reviews: p.get("reviews") || "100",
+        name: pick("name", "اسم المحل"),
+        phone: pick("phone", ""),
+        cat: pick("cat", ""),
+        address: pick("address", "الرباط، المغرب"),
+        rating: pick("rating", "4.8"),
+        reviews: pick("reviews", "100"),
     };
 }
 
